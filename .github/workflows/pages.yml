@@ -1,9 +1,5 @@
 name: Publish project site
-on:
-  push:
-    branches: [main]
-    paths: ['docs/**', '.github/workflows/pages.yml']
-  workflow_dispatch:
+on: workflow_dispatch
 permissions:
   contents: read
   pages: write

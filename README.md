@@ -4,6 +4,8 @@ A free, open-source local screen recorder for desktop Chrome and Microsoft Edge.
 
 ![OpenRecord recorder](docs/assets/recorder-ready.png)
 
+[Project website](https://nirmalbrj7.github.io/OpenRecord/) · [Privacy policy](https://nirmalbrj7.github.io/OpenRecord/privacy.html) · [Latest release](https://github.com/nirmalbrj7/OpenRecord/releases/latest)
+
 ## Install from source
 
 1. Clone or download this repository. Open `chrome://extensions` or `edge://extensions`.

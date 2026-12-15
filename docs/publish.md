@@ -36,7 +36,7 @@
 
 ## Submission
 
-1. Verify the GitHub Pages homepage and policy URLs open without a login. Enable GitHub Actions as the Pages source first if needed.
+1. Verify the GitHub Pages homepage and policy URLs open without a login. For this project, GitHub Pages publishes from main → /docs. Forks can use the same branch setup.
 2. **Chrome:** Sign in to the [developer dashboard](https://chrome.google.com/webstore/devconsole/), add an item, upload the ZIP, fill Store listing/Privacy practices/Distribution, add screenshots and reviewer notes, then submit for review. See [Chrome listing requirements](https://developer.chrome.com/docs/webstore/cws-dashboard-listing).
 3. **Edge:** Open [Partner Center](https://partner.microsoft.com/dashboard/microsoftedge/overview), create an extension entry, upload the same ZIP, then set properties, listing assets, availability and certification notes. See [Microsoft publishing requirements](https://learn.microsoft.com/microsoft-edge/extensions-chromium/publish/publish-extension).
 4. Verify review status and matching public versions afterward. Packaging the extension is not submission or approval.
