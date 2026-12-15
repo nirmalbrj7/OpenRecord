@@ -1,0 +1,15 @@
+import { spawnSync } from 'node:child_process';
+import { mkdirSync, readFileSync, rmSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+const root = new URL('../', import.meta.url);
+const extension = new URL('extension/', root);
+const manifest = JSON.parse(readFileSync(new URL('manifest.json', extension), 'utf8'));
+if (!/^\d+\.\d+\.\d+$/.test(manifest.version)) throw new Error('Invalid release version.');
+const folder = new URL('dist/', root);
+mkdirSync(folder, { recursive:true });
+const archive = new URL('OpenRecord-' + manifest.version + '-store.zip', folder);
+rmSync(archive, {force:true});
+const paths = ['manifest.json','background.js','recorder.html','recorder.css','recorder.mjs','core.mjs','composition.mjs','compose-worker.js','privacy.html','LICENSE','icons/icon16.png','icons/icon32.png','icons/icon48.png','icons/icon128.png'];
+const result = spawnSync('zip', ['-X', '-q', fileURLToPath(archive), ...paths], {cwd:fileURLToPath(extension),stdio:'inherit'});
+if (result.status !== 0) throw result.error || new Error('zip command failed');
+console.log(fileURLToPath(archive));
